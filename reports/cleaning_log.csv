@@ -1,0 +1,7 @@
+step,rows
+Food retail in ZMVM (DENUE 05/2026),247646
+"…with valid coordinates, no duplicate ids",247646
+Independent tiendas de abarrotes,114000
+…matched to a 2020 Census urban AGEB,113159
+…excluding AGEBs with impossible zero values (institutional areas),113157
+Final feature table (stores_features.parquet),113157
