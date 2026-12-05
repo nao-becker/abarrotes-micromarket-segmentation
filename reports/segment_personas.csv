@@ -1,0 +1,5 @@
+segment,name,stores,share_%,n_abarrotes_500m,dist_abarrotes_m,n_chains_500m,n_beer_500m,n_food_shops_500m,dist_minisupers_m,dist_supermarkets_m,residents_per_tienda,avg_schooling,pct_car,pct_65plus,household_size,years_since_first_seen
+0,Busy mixed-income commercial streets,40538,35.8,77.0,41.0,3.0,2.0,89.0,639.0,858.0,165.9,10.28,0.37,0.1,3.63,12.0
+1,Underserved peripheral areas,19084,16.9,24.0,65.0,0.0,0.0,14.0,2491.0,2636.5,112.36,9.8,0.39,0.06,3.87,7.0
+2,Established middle-class neighbourhoods,17381,15.4,36.0,59.0,2.0,1.0,40.0,674.0,672.0,285.0,12.01,0.55,0.12,3.23,12.0
+3,"Dense popular neighbourhoods, newer stores",36154,32.0,75.0,41.0,1.0,1.0,62.0,1139.5,1394.0,126.58,9.33,0.31,0.06,3.87,7.0
