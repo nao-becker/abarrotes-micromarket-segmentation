@@ -1,0 +1,4 @@
+policy,priority_rate_low,priority_rate_medium,priority_rate_high,parity_gap_high_minus_low,disparate_impact_high_vs_low
+A: busy streets + middle class (0+2),0.818,0.455,0.126,-0.692,0.154
+B: underserved + dense popular (1+3),0.182,0.545,0.874,0.692,4.808
+C: dense commercial areas (0+3),0.482,0.808,0.738,0.256,1.531
